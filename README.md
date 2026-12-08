@@ -2,7 +2,7 @@
 
 <div align="center">
   
-![License: Source Available](https://img.shields.io/badge/License-Source%20Available-blue)
+![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
 ![Status: Production](https://img.shields.io/badge/Status-Production-green)
 ![Version](https://img.shields.io/badge/Version-v13.0-orange)
 ![Tech Stack](https://img.shields.io/badge/Tech-Next.js%20%7C%20Python%20%7C%20DeepSeek%20%7C%20Llama%203.3-black)
@@ -100,4 +100,4 @@ npm run dev
 ---
 
 ## 📄 License
-© 2024-2026 Vinayak. This project is licensed under a custom **Source Available License**. Modification and redistribution are prohibited. See [LICENSE](LICENSE) for details.
+© 2024-2026 Vinayak Malhotra. This project is open source under the **MIT License**: you are free to use, modify and redistribute it. See [LICENSE](LICENSE) for details.
